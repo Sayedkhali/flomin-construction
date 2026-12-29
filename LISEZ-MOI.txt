@@ -1,0 +1,23 @@
+FLOMIN CONSTRUCTION — site vitrine
+=================================
+
+Fichiers :
+- index.html : contenu du site
+- style.css : design responsive
+- script.js : menu mobile et formulaire de demande
+
+Publication OVH :
+1. Décompressez l'archive.
+2. Ouvrez l'espace FTP de votre hébergement OVH.
+3. Ouvrez le dossier www.
+4. Envoyez index.html, style.css et script.js directement dans www.
+5. Ouvrez votre adresse d'hébergement pour vérifier le site.
+
+À personnaliser avant publication :
+- Remplacer le logo typographique provisoire par le logo original.
+- Remplacer les photos d'illustration par vos photos de chantiers.
+- Remplacer contact@flomin-construction.fr par votre adresse e-mail réelle.
+- Vérifier que le domaine flomin-construction.fr est bien réservé et configuré.
+
+Le formulaire ouvre l'application e-mail du visiteur (il n'enregistre pas les demandes sur un serveur).
+Le site utilise des photos hébergées sur Unsplash et une police Google Fonts ; une connexion Internet est nécessaire pour les charger.
