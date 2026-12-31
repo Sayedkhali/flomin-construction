@@ -53,3 +53,9 @@ Object.assign(I18N.en,{"À propos de nous":"About us","FLOMIN CONSTRUCTION est s
 Object.assign(I18N.ar,{"À propos de nous":"نبذة عنا","FLOMIN CONSTRUCTION est spécialisée dans la rénovation intérieure : salles de bain, cuisines, peinture, électricité, plomberie, sols et rénovation complète. Nous avons plus de vingt ans d'expérience dans le métier. Nous intervenons partout en France.":"FLOMIN CONSTRUCTION متخصصة في التجديد الداخلي: حمامات، مطابخ، دهانات، كهرباء، سباكة، أرضيات وتجديد كامل. لدينا خبرة أكثر من عشرين عاماً في المهنة. نشتغل في فرنسا كلها.","Voir nos photos":"شوف صور شغلنا"});
 Object.assign(I18N.it,{"À propos de nous":"Chi siamo","FLOMIN CONSTRUCTION est spécialisée dans la rénovation intérieure : salles de bain, cuisines, peinture, électricité, plomberie, sols et rénovation complète. Nous avons plus de vingt ans d'expérience dans le métier. Nous intervenons partout en France.":"FLOMIN CONSTRUCTION è specializzata nella ristrutturazione di interni: bagni, cucine, pittura, impianti elettrici, idraulica, pavimenti e ristrutturazione completa. Abbiamo più di vent'anni di esperienza nel settore. Interveniamo in tutta la Francia.","Voir nos photos":"Guarda le nostre foto"});
 try{const aboutLang=localStorage.getItem('flomin-lang')||'fr';if(aboutLang!=='fr')setLanguage(aboutLang);}catch(e){}
+
+// Hero instalments line translations.
+Object.assign(I18N.en,{"en plusieurs fois jusqu'à 24 mois":"in instalments over up to 24 months"});
+Object.assign(I18N.ar,{"en plusieurs fois jusqu'à 24 mois":"بالتقسيط حتى 24 شهر"});
+Object.assign(I18N.it,{"en plusieurs fois jusqu'à 24 mois":"a rate fino a 24 mesi"});
+try{const heroLang=localStorage.getItem('flomin-lang')||'fr';if(heroLang!=='fr')setLanguage(heroLang);}catch(e){}
