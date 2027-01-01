@@ -12,7 +12,7 @@
 
 /* Logo beside Flomin, language word selector, responsive */
 html,body{max-width:100%;overflow-x:hidden}img{max-width:100%;height:auto}.brand{display:flex;align-items:center;gap:10px;min-width:0}.brand-logo{width:48px;height:48px;object-fit:contain;flex:0 0 auto}.language-box{display:flex;align-items:center;gap:6px;margin-inline:auto;font-weight:600;font-size:14px;white-space:nowrap}.language-box select{max-width:118px;padding:6px;border:1px solid #ccd6df;border-radius:8px;background:#fff;font:inherit}.site-header{gap:16px}.nav{flex-wrap:wrap}
-@media(max-width:800px){.site-header{flex-wrap:wrap;height:auto;min-height:74px;padding-top:10px;padding-bottom:10px;row-gap:8px}.language-box{order:3;margin-inline:0}.menu-toggle{margin-inline-start:auto}.brand-logo{width:42px;height:42px}.hero{min-height:520px;height:auto}.hero-content{max-width:100%}}
+@media(max-width:800px){.site-header{flex-wrap:nowrap;height:auto;min-height:74px;padding:10px 4%;gap:8px}.language-box{order:2;margin-inline-start:auto;flex:0 1 auto;min-width:0}.language-box label{display:none}.menu-toggle{order:3;margin-inline-start:0;flex:0 0 auto}.brand-logo{width:42px;height:42px}.hero{min-height:520px;height:auto}.hero-content{max-width:100%}}
 @media(max-width:480px){.brand-name{font-size:12px}.brand-logo{width:38px;height:38px}.language-box{font-size:13px}.language-box select{max-width:104px;padding:5px}.hero h1{font-size:42px;line-height:1.05}.section-wrap,.contact{padding-left:6%;padding-right:6%}.service-grid,.project-grid,.intro-grid,.feature,.contact-inner{grid-template-columns:1fr!important}.hero-actions{flex-wrap:wrap}.btn{max-width:100%}}
 
 /* Installment offer, client form, sticky contact */
